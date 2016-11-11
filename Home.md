@@ -4,7 +4,7 @@ You can download this app by searching 'NT Soul Recall' on the Play Store or by 
 
 #Introduction
 
-This app was designed for personal use as an offline scripture memorization aide. Included translations are KJV, NKJV, NIV, NASB, HCSB, and RVR1960 (Spanish). The program defaults to using only KJV for New Testament only. You can add the Old Testament from the settings menu. To access other translations, go to the database menu, select preferred translation and click on 'Cache selected version.' If you prefer to show the words of a verse before the reference, check 'Reverse Mode' in settings menu.
+This app was designed for personal use as an offline scripture memorization aide. Included translations are KJV, NKJV, NIV, NASB, HCSB, and RVR1960 (Spanish). The program defaults to using only KJV for New Testament only. You can add the Old Testament from the settings menu. To access other translations, go to the database menu, select preferred translation and click on 'Cache selected version.' If you prefer to view the words of a verse before the reference, check 'Reverse Mode' in settings menu.
 
 #Learning Scripture
 
