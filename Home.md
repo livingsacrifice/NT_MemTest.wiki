@@ -1,4 +1,6 @@
-Welcome to the NT_MemTest wiki! You can download this app by searching 'NT Soul Recall' on the Play Store or by pulling the latest .apk file uploaded here.
+Welcome to the NT_MemTest wiki! 
+
+You can download this app by searching 'NT Soul Recall' on the Play Store or by pulling the latest .apk file uploaded here.
 
 #Introduction
 
